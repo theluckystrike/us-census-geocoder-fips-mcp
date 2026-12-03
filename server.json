@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/us-census-geocoder-fips-mcp",
+  "title": "US Census Geocoder FIPS MCP",
+  "description": "Live US Census Geocoder for address matching, FIPS codes, Census tracts, blocks, and districts.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/us-census-geocoder-fips-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/us-census-geocoder-fips-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://us-census-geocoder-fips-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
